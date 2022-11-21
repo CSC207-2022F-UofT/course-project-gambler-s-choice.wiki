@@ -1,4 +1,4 @@
-Game clean arch.
+Game clean architecture
 * game factory 
 * game input boundary
 * game controller
